@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Express - Lanchonete</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Sabor Express Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="carrinho.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: url('images/hero-bg.svg'); background-size: cover; background-position: center;">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Saboreie o melhor da culinária rápida</h2>
+                <p>Lanches artesanais preparados com ingredientes frescos e de qualidade</p>
+                <a href="cardapio.html" class="btn">Ver Cardápio</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-products">
+        <div class="container">
+            <h2>Destaques do Dia</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/burger.svg" alt="Hambúrguer Especial">
+                    <h3>Hambúrguer Especial</h3>
+                    <p>Pão artesanal, 180g de carne, queijo cheddar, bacon crocante e molho especial</p>
+                    <p class="price">R$ 28,90</p>
+                    <button class="btn add-to-cart" data-id="1" data-name="Hambúrguer Especial" data-price="28.90">Adicionar ao Carrinho</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/pizza.svg" alt="Pizza Especial">
+                    <h3>Pizza Especial</h3>
+                    <p>Pizza com massa fina, molho de tomate caseiro, queijo mussarela, pepperoni e manjericão</p>
+                    <p class="price">R$ 19,90</p>
+                    <button class="btn add-to-cart" data-id="2" data-name="Pizza Especial" data-price="19.90">Adicionar ao Carrinho</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/drink.svg" alt="Milk Shake de Chocolate">
+                    <h3>Milk Shake de Chocolate</h3>
+                    <p>Milk shake cremoso de chocolate com calda e chantilly</p>
+                    <p class="price">R$ 15,90</p>
+                    <button class="btn add-to-cart" data-id="3" data-name="Milk Shake de Chocolate" data-price="15.90">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2>Categorias</h2>
+            <div class="categories-grid">
+                <a href="cardapio.html#hamburgueres" class="category-card">
+                    <div class="category-icon"><img src="images/burger.svg" alt="Hambúrgueres" style="width: 60px; height: 60px;"></div>
+                    <h3>Hambúrgueres</h3>
+                </a>
+                <a href="cardapio.html#porcoes" class="category-card">
+                    <div class="category-icon"><img src="images/pizza.svg" alt="Pizzas" style="width: 60px; height: 60px;"></div>
+                    <h3>Pizzas</h3>
+                </a>
+                <a href="cardapio.html#bebidas" class="category-card">
+                    <div class="category-icon"><img src="images/drink.svg" alt="Bebidas" style="width: 60px; height: 60px;"></div>
+                    <h3>Bebidas</h3>
+                </a>
+                <a href="cardapio.html#sobremesas" class="category-card">
+                    <div class="category-icon"><img src="images/dessert.svg" alt="Sobremesas" style="width: 60px; height: 60px;"></div>
+                    <h3>Sobremesas</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>O que nossos clientes dizem</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"O melhor hambúrguer que já comi! Suculento e com ingredientes de qualidade. Recomendo!"</p>
+                    <p class="customer-name">- Maria Silva</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Atendimento rápido e comida deliciosa. As batatas fritas são imperdíveis!"</p>
+                    <p class="customer-name">- João Santos</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Ambiente agradável e milk shakes incríveis. Sempre volto com a família!"</p>
+                    <p class="customer-name">- Ana Oliveira</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Sabor Express</h2>
+                    <p>Lanches rápidos e deliciosos</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cardapio.html">Cardápio</a></li>
+                        <li><a href="sobre.html">Sobre Nós</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123 - Centro</p>
+                    <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@saborexpress.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Redes Sociais</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Sabor Express. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

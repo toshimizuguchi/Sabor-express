@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- Ice Cream -->
+  <!-- Cone -->
+  <path d="M120,150 L150,280 L180,150 Z" fill="#D69E6A" />
+  <path d="M125,160 L150,270 L175,160 Z" fill="#E6B980" />
+  
+  <!-- Ice cream scoops -->
+  <circle cx="150" cy="120" r="50" fill="#F9C6CF" /> <!-- Strawberry -->
+  <circle cx="150" cy="80" r="40" fill="#7ACBF9" /> <!-- Blueberry -->
+  <circle cx="150" cy="50" r="30" fill="#F5F5DC" /> <!-- Vanilla -->
+  
+  <!-- Sprinkles -->
+  <g>
+    <rect x="130" y="60" width="8" height="2" fill="#FF0000" transform="rotate(30 130 60)" />
+    <rect x="160" y="65" width="8" height="2" fill="#00FF00" transform="rotate(-20 160 65)" />
+    <rect x="145" y="40" width="8" height="2" fill="#0000FF" transform="rotate(10 145 40)" />
+    <rect x="170" y="50" width="8" height="2" fill="#FF00FF" transform="rotate(50 170 50)" />
+    <rect x="135" y="50" width="8" height="2" fill="#FFFF00" transform="rotate(-40 135 50)" />
+  </g>
+  
+  <!-- Cherry on top -->
+  <circle cx="150" cy="25" r="10" fill="#FF0000" />
+  <path d="M150,25 C160,10 170,0 180,-5" stroke="#7A5548" stroke-width="2" fill="none" />
+  
+  <!-- Chocolate syrup -->
+  <path d="M150,25 C170,30 190,50 180,80 C200,70 210,90 190,110 C210,120 200,140 180,130" stroke="#4E342E" stroke-width="4" fill="none" />
+</svg>

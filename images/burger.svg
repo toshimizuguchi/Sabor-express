@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- Burger -->
+  <!-- Bun top -->
+  <ellipse cx="150" cy="100" rx="100" ry="50" fill="#F5BB60" />
+  <ellipse cx="150" cy="100" rx="90" ry="45" fill="#F8C976" />
+  
+  <!-- Sesame seeds -->
+  <g fill="#F2F2F2">
+    <circle cx="110" cy="80" r="4" />
+    <circle cx="130" cy="70" r="4" />
+    <circle cx="160" cy="75" r="4" />
+    <circle cx="190" cy="85" r="4" />
+    <circle cx="125" cy="95" r="4" />
+    <circle cx="170" cy="90" r="4" />
+  </g>
+  
+  <!-- Lettuce -->
+  <path d="M50,120 C70,100 100,130 130,110 C160,130 190,100 210,110 C230,120 250,110 260,120 L260,140 C230,130 210,150 180,130 C150,150 120,130 90,140 C60,130 40,150 50,140 Z" fill="#75B04B" />
+  
+  <!-- Cheese -->
+  <path d="M60,140 L240,140 L250,160 L40,160 Z" fill="#F7BF16" />
+  
+  <!-- Patty -->
+  <ellipse cx="150" cy="180" rx="110" ry="30" fill="#663014" />
+  <ellipse cx="150" cy="180" rx="100" ry="25" fill="#8B4513" />
+  
+  <!-- Tomato -->
+  <ellipse cx="150" cy="210" rx="100" ry="15" fill="#D84B4B" />
+  
+  <!-- Bun bottom -->
+  <ellipse cx="150" cy="240" rx="100" ry="40" fill="#F5BB60" />
+  <ellipse cx="150" cy="240" rx="90" ry="35" fill="#F8C976" />
+</svg>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Sabor Express</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Sabor Express Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html" class="active">Cardápio</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="carrinho.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-header">
+                <h2>Nosso Cardápio</h2>
+                <p>Conheça nossas deliciosas opções preparadas com ingredientes selecionados</p>
+            </div>
+
+            <div class="menu-categories">
+                <button class="menu-category-btn active" data-category="all">Todos</button>
+                <button class="menu-category-btn" data-category="hamburgueres">Hambúrgueres</button>
+                <button class="menu-category-btn" data-category="porcoes">Porções</button>
+                <button class="menu-category-btn" data-category="bebidas">Bebidas</button>
+                <button class="menu-category-btn" data-category="sobremesas">Sobremesas</button>
+            </div>
+
+            <div class="menu-items">
+                <!-- Hambúrgueres -->
+                <div class="menu-category" id="hamburgueres">
+                    <h3 class="menu-category-title">Hambúrgueres</h3>
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Hambúrguer Clássico">
+                            <h3>Hambúrguer Clássico</h3>
+                            <p>Pão, hambúrguer 150g, queijo, alface, tomate e molho especial</p>
+                            <p class="price">R$ 22,90</p>
+                            <button class="btn add-to-cart" data-id="101" data-name="Hambúrguer Clássico" data-price="22.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Hambúrguer Especial">
+                            <h3>Hambúrguer Especial</h3>
+                            <p>Pão artesanal, 180g de carne, queijo cheddar, bacon crocante e molho especial</p>
+                            <p class="price">R$ 28,90</p>
+                            <button class="btn add-to-cart" data-id="102" data-name="Hambúrguer Especial" data-price="28.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Hambúrguer Duplo">
+                            <h3>Hambúrguer Duplo</h3>
+                            <p>Pão, dois hambúrgueres de 150g, queijo cheddar, bacon, cebola caramelizada e molho barbecue</p>
+                            <p class="price">R$ 32,90</p>
+                            <button class="btn add-to-cart" data-id="103" data-name="Hambúrguer Duplo" data-price="32.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Hambúrguer Vegetariano">
+                            <h3>Hambúrguer Vegetariano</h3>
+                            <p>Pão integral, hambúrguer de grão de bico, queijo, alface, tomate e molho de iogurte</p>
+                            <p class="price">R$ 26,90</p>
+                            <button class="btn add-to-cart" data-id="104" data-name="Hambúrguer Vegetariano" data-price="26.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Hambúrguer de Frango">
+                            <h3>Hambúrguer de Frango</h3>
+                            <p>Pão, hambúrguer de frango empanado, queijo, alface, tomate e molho de mostarda e mel</p>
+                            <p class="price">R$ 24,90</p>
+                            <button class="btn add-to-cart" data-id="105" data-name="Hambúrguer de Frango" data-price="24.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Hambúrguer Gourmet">
+                            <h3>Hambúrguer Gourmet</h3>
+                            <p>Pão brioche, hambúrguer 200g, queijo gorgonzola, cebola caramelizada, rúcula e geleia de bacon</p>
+                            <p class="price">R$ 34,90</p>
+                            <button class="btn add-to-cart" data-id="106" data-name="Hambúrguer Gourmet" data-price="34.90">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Porções -->
+                <div class="menu-category" id="porcoes">
+                    <h3 class="menu-category-title">Porções</h3>
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Batata Frita">
+                            <h3>Batata Frita</h3>
+                            <p>Porção de batatas fritas crocantes</p>
+                            <p class="price">R$ 15,90</p>
+                            <button class="btn add-to-cart" data-id="201" data-name="Batata Frita" data-price="15.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Batata Frita Suprema">
+                            <h3>Batata Frita Suprema</h3>
+                            <p>Batata frita crocante com queijo derretido, bacon e cebola caramelizada</p>
+                            <p class="price">R$ 19,90</p>
+                            <button class="btn add-to-cart" data-id="202" data-name="Batata Frita Suprema" data-price="19.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Onion Rings">
+                            <h3>Onion Rings</h3>
+                            <p>Anéis de cebola empanados e fritos</p>
+                            <p class="price">R$ 17,90</p>
+                            <button class="btn add-to-cart" data-id="203" data-name="Onion Rings" data-price="17.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/burger.svg" alt="Nuggets de Frango">
+                            <h3>Nuggets de Frango</h3>
+                            <p>10 unidades de nuggets de frango com molho barbecue</p>
+                            <p class="price">R$ 18,90</p>
+                            <button class="btn add-to-cart" data-id="204" data-name="Nuggets de Frango" data-price="18.90">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bebidas -->
+                <div class="menu-category" id="bebidas">
+                    <h3 class="menu-category-title">Bebidas</h3>
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <img src="images/drink.svg" alt="Refrigerante">
+                            <h3>Refrigerante</h3>
+                            <p>Lata 350ml (Coca-Cola, Guaraná, Sprite, Fanta)</p>
+                            <p class="price">R$ 5,90</p>
+                            <button class="btn add-to-cart" data-id="301" data-name="Refrigerante" data-price="5.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/drink.svg" alt="Suco Natural">
+                            <h3>Suco Natural</h3>
+                            <p>Copo 400ml (Laranja, Limão, Abacaxi, Morango)</p>
+                            <p class="price">R$ 8,90</p>
+                            <button class="btn add-to-cart" data-id="302" data-name="Suco Natural" data-price="8.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/drink.svg" alt="Milk Shake de Chocolate">
+                            <h3>Milk Shake de Chocolate</h3>
+                            <p>Milk shake cremoso de chocolate com calda e chantilly</p>
+                            <p class="price">R$ 15,90</p>
+                            <button class="btn add-to-cart" data-id="303" data-name="Milk Shake de Chocolate" data-price="15.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/drink.svg" alt="Milk Shake de Morango">
+                            <h3>Milk Shake de Morango</h3>
+                            <p>Milk shake cremoso de morango com calda e chantilly</p>
+                            <p class="price">R$ 15,90</p>
+                            <button class="btn add-to-cart" data-id="304" data-name="Milk Shake de Morango" data-price="15.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/drink.svg" alt="Água Mineral">
+                            <h3>Água Mineral</h3>
+                            <p>Garrafa 500ml (com ou sem gás)</p>
+                            <p class="price">R$ 4,50</p>
+                            <button class="btn add-to-cart" data-id="305" data-name="Água Mineral" data-price="4.50">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sobremesas -->
+                <div class="menu-category" id="sobremesas">
+                    <h3 class="menu-category-title">Sobremesas</h3>
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <img src="images/dessert.svg" alt="Brownie com Sorvete">
+                            <h3>Brownie com Sorvete</h3>
+                            <p>Brownie de chocolate quente com sorvete de creme e calda de chocolate</p>
+                            <p class="price">R$ 14,90</p>
+                            <button class="btn add-to-cart" data-id="401" data-name="Brownie com Sorvete" data-price="14.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/dessert.svg" alt="Cheesecake de Frutas Vermelhas">
+                            <h3>Cheesecake de Frutas Vermelhas</h3>
+                            <p>Fatia de cheesecake com calda de frutas vermelhas</p>
+                            <p class="price">R$ 12,90</p>
+                            <button class="btn add-to-cart" data-id="402" data-name="Cheesecake de Frutas Vermelhas" data-price="12.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/dessert.svg" alt="Petit Gateau">
+                            <h3>Petit Gateau</h3>
+                            <p>Bolinho de chocolate com interior derretido, acompanhado de sorvete de creme</p>
+                            <p class="price">R$ 16,90</p>
+                            <button class="btn add-to-cart" data-id="403" data-name="Petit Gateau" data-price="16.90">Adicionar ao Carrinho</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/dessert.svg" alt="Pudim de Leite">
+                            <h3>Pudim de Leite</h3>
+                            <p>Pudim de leite condensado com calda de caramelo</p>
+                            <p class="price">R$ 9,90</p>
+                            <button class="btn add-to-cart" data-id="404" data-name="Pudim de Leite" data-price="9.90">Adicionar ao Carrinho</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Sabor Express</h2>
+                    <p>Lanches rápidos e deliciosos</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cardapio.html">Cardápio</a></li>
+                        <li><a href="sobre.html">Sobre Nós</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123 - Centro</p>
+                    <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@saborexpress.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Redes Sociais</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Sabor Express. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Filtrar produtos por categoria
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryButtons = document.querySelectorAll('.menu-category-btn');
+            const menuCategories = document.querySelectorAll('.menu-category');
+            
+            // Função para mostrar/esconder categorias
+            function filterCategories(category) {
+                if (category === 'all') {
+                    menuCategories.forEach(cat => {
+                        cat.style.display = 'block';
+                    });
+                } else {
+                    menuCategories.forEach(cat => {
+                        if (cat.id === category) {
+                            cat.style.display = 'block';
+                        } else {
+                            cat.style.display = 'none';
+                        }
+                    });
+                }
+            }
+            
+            // Adicionar event listeners aos botões de categoria
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remover classe active de todos os botões
+                    categoryButtons.forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    
+                    // Adicionar classe active ao botão clicado
+                    button.classList.add('active');
+                    
+                    // Filtrar categorias
+                    const category = button.getAttribute('data-category');
+                    filterCategories(category);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

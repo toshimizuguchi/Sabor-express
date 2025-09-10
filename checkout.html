@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Pedido - Sabor Express</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Sabor Express Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="carrinho.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="checkout-section">
+        <div class="container">
+            <div class="cart-header">
+                <h2>Finalizar Pedido</h2>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <h3>Dados de Entrega</h3>
+                    <form id="checkout-form">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefone</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Endereço</label>
+                            <input type="text" id="address" class="form-control" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="number">Número</label>
+                                <input type="text" id="number" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="complement">Complemento</label>
+                                <input type="text" id="complement" class="form-control">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="neighborhood">Bairro</label>
+                                <input type="text" id="neighborhood" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="city">Cidade</label>
+                                <input type="text" id="city" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="zipcode">CEP</label>
+                            <input type="text" id="zipcode" class="form-control" required>
+                        </div>
+
+                        <div class="payment-methods">
+                            <h3>Forma de Pagamento</h3>
+                            <div class="payment-method">
+                                <input type="radio" id="credit-card" name="payment" value="credit-card" required>
+                                <label for="credit-card">Cartão de Crédito</label>
+                            </div>
+                            <div class="payment-method">
+                                <input type="radio" id="debit-card" name="payment" value="debit-card">
+                                <label for="debit-card">Cartão de Débito</label>
+                            </div>
+                            <div class="payment-method">
+                                <input type="radio" id="pix" name="payment" value="pix">
+                                <label for="pix">PIX</label>
+                            </div>
+                            <div class="payment-method">
+                                <input type="radio" id="cash" name="payment" value="cash">
+                                <label for="cash">Dinheiro</label>
+                            </div>
+                        </div>
+
+                        <button type="submit" id="order-btn" class="btn checkout-btn">Finalizar Pedido</button>
+                    </form>
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Resumo do Pedido</h3>
+                    <div id="summary-content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Sabor Express</h2>
+                    <p>Lanches rápidos e deliciosos</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cardapio.html">Cardápio</a></li>
+                        <li><a href="sobre.html">Sobre Nós</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123 - Centro</p>
+                    <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@saborexpress.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Redes Sociais</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Sabor Express. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Atualizar resumo do pedido
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const summaryContent = document.getElementById('summary-content');
+            
+            if (summaryContent) {
+                // Verificar se o carrinho está vazio
+                if (cart.length === 0) {
+                    window.location.href = 'carrinho.html';
+                    return;
+                }
+                
+                // Calcular valores
+                const subtotal = cart.reduce((total, item) => total + (item.price * item.quantity), 0);
+                const shipping = 5.00;
+                const total = subtotal + shipping;
+                
+                // Criar HTML para itens do carrinho
+                let itemsHtml = '';
+                cart.forEach(item => {
+                    const itemTotal = item.price * item.quantity;
+                    itemsHtml += `
+                        <div class="summary-item">
+                            <span>${item.name} x${item.quantity}</span>
+                            <span>R$ ${itemTotal.toFixed(2)}</span>
+                        </div>
+                    `;
+                });
+                
+                // Adicionar resumo completo
+                summaryContent.innerHTML = `
+                    ${itemsHtml}
+                    <div class="summary-item">
+                        <span>Subtotal</span>
+                        <span>R$ ${subtotal.toFixed(2)}</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Frete</span>
+                        <span>R$ ${shipping.toFixed(2)}</span>
+                    </div>
+                    <div class="summary-item summary-total">
+                        <span>Total</span>
+                        <span>R$ ${total.toFixed(2)}</span>
+                    </div>
+                `;
+            }
+            
+            // Validação do formulário
+            const form = document.getElementById('checkout-form');
+            if (form) {
+                form.addEventListener('submit', function(event) {
+                    event.preventDefault();
+                    
+                    // Validar campos
+                    if (form.checkValidity()) {
+                        // Simular processamento do pedido
+                        const orderBtn = document.getElementById('order-btn');
+                        orderBtn.disabled = true;
+                        orderBtn.textContent = 'Processando...';
+                        
+                        setTimeout(() => {
+                            // Limpar carrinho
+                            localStorage.removeItem('cart');
+                            
+                            // Redirecionar para página de confirmação
+                            window.location.href = 'confirmacao.html';
+                        }, 2000);
+                    } else {
+                        // Mostrar validações nativas do navegador
+                        form.reportValidity();
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

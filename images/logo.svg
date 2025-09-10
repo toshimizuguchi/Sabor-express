@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <style>
+    .logo-text { font-family: 'Arial', sans-serif; font-weight: bold; }
+    .main-text { font-size: 24px; fill: #ff6b00; }
+    .sub-text { font-size: 12px; fill: #666; }
+    .burger { fill: #ff6b00; }
+  </style>
+  
+  <!-- Burger Icon -->
+  <path class="burger" d="M30,15 L30,20 L10,20 L10,15 L30,15 Z M30,25 L30,30 L10,30 L10,25 L30,25 Z M30,35 L30,40 L10,40 L10,35 L30,35 Z" />
+  
+  <!-- Text -->
+  <text x="45" y="30" class="logo-text main-text">Sabor Express</text>
+  <text x="45" y="45" class="logo-text sub-text">Lanches rápidos e deliciosos</text>
+</svg>

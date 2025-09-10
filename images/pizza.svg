@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- Pizza -->
+  <!-- Base -->
+  <circle cx="150" cy="150" r="120" fill="#F2C94C" />
+  <circle cx="150" cy="150" r="110" fill="#E0B03B" />
+  
+  <!-- Cheese -->
+  <circle cx="150" cy="150" r="105" fill="#F2994A" />
+  
+  <!-- Tomato sauce spots -->
+  <g fill="#EB5757">
+    <circle cx="100" cy="100" r="10" />
+    <circle cx="180" cy="90" r="12" />
+    <circle cx="120" cy="170" r="15" />
+    <circle cx="200" cy="160" r="10" />
+    <circle cx="90" cy="200" r="12" />
+    <circle cx="210" cy="120" r="8" />
+    <circle cx="150" cy="130" r="10" />
+  </g>
+  
+  <!-- Pepperoni -->
+  <g fill="#C53030">
+    <circle cx="110" cy="120" r="12" />
+    <circle cx="170" cy="110" r="12" />
+    <circle cx="140" cy="190" r="12" />
+    <circle cx="190" cy="180" r="12" />
+    <circle cx="100" cy="180" r="12" />
+    <circle cx="200" cy="130" r="12" />
+    <circle cx="150" cy="150" r="12" />
+  </g>
+  
+  <!-- Basil leaves -->
+  <g fill="#27AE60">
+    <ellipse cx="130" cy="100" rx="10" ry="6" transform="rotate(30 130 100)" />
+    <ellipse cx="180" cy="140" rx="10" ry="6" transform="rotate(-20 180 140)" />
+    <ellipse cx="120" cy="200" rx="10" ry="6" transform="rotate(10 120 200)" />
+  </g>
+  
+  <!-- Crust -->
+  <path d="M150,30 A120,120 0 1,1 30,150 A10,10 0 0,1 40,140 A110,110 0 1,0 150,40 A10,10 0 0,1 150,30 Z" fill="#C49A6C" />
+</svg>
